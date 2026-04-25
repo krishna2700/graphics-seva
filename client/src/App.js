@@ -21,6 +21,7 @@ import DownloadRequests from "./pages/Owner/DownloadRequests";
 import { AuthContext } from "./context/AuthContext";
 import ProjectDetails from "./pages/Common/ProjectDetails";
 import ImageView from "./pages/Common/ImageView";
+import SevaPage from "./pages/Common/SevaPage";
 
 const App = () => {
   const { isAuthenticated, userRole } = React.useContext(AuthContext);
@@ -131,6 +132,7 @@ const App = () => {
                       }
                     />
                     <Route path="/common" element={<CommonPage />} />
+                    <Route path="/seva" element={<SevaPage />} />
                   </Routes>
                 </Box>
               </Box>
